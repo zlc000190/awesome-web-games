@@ -244,3 +244,5 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+
+- [MECCHA CHAMELEON](https://mecchachameleon.art/) — A Steam hide-and-seek mimicry game and fan-made companion site.
